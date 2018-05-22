@@ -2,13 +2,13 @@ A manifesto for load testing along the lines of the [twelve-factor app](https://
 
 ## Codebase
 
-**Load tests belong in the same VCS repo as the code they test.**
+**Store load tests in the same VCS repo as the code they test.**
 
 In the past load tests were often dotted around separate VCS repositories, or not even checked into a VCS. To ensure that code stays in sync with its load tests, the two are kept together.
 
 ## Test Harness
 
-**Load tests are executable from the same test harness as your other tests.**
+**Write load tests in the same test harness as your other tests.**
 
 Load tests are first-class tests. They should be executable from the same test harness as your other tests.
 
@@ -20,9 +20,9 @@ The rate (requests per second) can vary between your laptop, CI, and a load test
 
 ## Drivers
 
-**Load tests are decoupled from the drivers that execute them.**
+**Decouple the load test definition from the driver that executes it.**
 
-The code for a load test is defined in terms of an abstract DSL for load testing, not the driver(s) that execute it.
+The code for a load test is defined in terms of an abstract DSL for load testing. It is not defined in terms of the driver(s) that execute it.
 
 It should be possible to run the same load test suite using one driver on your laptop, and another driver on a load testing server.
 
@@ -30,4 +30,4 @@ It should be possible to run the same load test suite using one driver on your l
 
 **Treat the HTTP Service Under Test as an attached resource.**
 
-The code for a load test should not know whether your Service Under Test is running locally or on a remote server. To the test, it is simply an attached resource, accessed via a URL or other locator stored in the driver config.
+The load test does not know whether your Service Under Test is running locally or on a remote server. To the test, it is simply an attached resource, accessed via a URL or other locator stored in the driver config.
