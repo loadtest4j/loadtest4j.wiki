@@ -14,7 +14,7 @@ _Antipatterns:_ Load tests in separate VCS repositories from the code they test.
 
 The code for a load test is defined in terms of an abstract DSL for load testing. It is not defined in terms of the driver(s) that execute it. As a result, the same load test suite can be run using one driver on your laptop, and another driver on a load testing server.
 
-_Antipattern:_ Load test libraries that couple your test definition to their own execution driver.
+_Antipattern:_ Load test libraries that couple your test definition to an execution driver.
 
 ## Language
 
