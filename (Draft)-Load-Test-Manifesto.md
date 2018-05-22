@@ -44,6 +44,8 @@ _Antipattern:_ Hardcoding the base URL of the Service Under Test in the load tes
 
 **Put load tests in the same test harness as your other tests.**
 
-Load tests are first-class tests. Your test harness and IDE should see load tests as 'just another bunch of tests', and be able to execute them accordingly.
+Load tests are first-class tests. Your test harness and IDE should see load tests as 'just another bunch of tests', and be able to execute them just as easily.
+
+Load tests are slow, so keep them out of the auto-test loop that runs your fast tests. Use test group annotations to achieve this.
 
 _Antipattern:_ Load tests that live outside the test harness, which can only be run by a separate invocation.
