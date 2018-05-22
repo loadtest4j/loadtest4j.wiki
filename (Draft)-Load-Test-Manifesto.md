@@ -4,19 +4,27 @@ A manifesto for load testing along the lines of the [twelve-factor app](https://
 
 **Load tests belong in the same VCS repo as the code they test.**
 
-In the past load tests were often dotted around separate VCS repositories, or not even checked into a VCS. Load tests are first-class tests, and so they must live with their code.
+In the past load tests were often dotted around separate VCS repositories, or not even checked into a VCS. To ensure that code stays in sync with its load tests, the two are kept together.
 
 ## Test Harness
 
 **Load tests are executable from the same test harness as your other tests.**
 
-Load tests are both first-class code and first-class tests. Their definitions should be written in the same language as your other tests. They should be executed from the same test harness as your other tests.
+Load tests are first-class tests. They should be executable from the same test harness as your other tests.
 
 ## Portability
 
-**Load tests should run everywhere your other tests can run.**
+**Load tests run everywhere that your other tests can run.**
 
 The rate (requests per second) can vary between your laptop, CI, and a load testing server, but the ability to execute them must not.
+
+## Drivers
+
+**Load tests are decoupled from the drivers that execute them.**
+
+The code for a load test is defined in terms of an abstract DSL for load testing, not the driver(s) that execute it.
+
+It should be possible to run the same load test suite using one driver on your laptop, and another driver on a load testing server.
 
 ## Service Under Test
 
