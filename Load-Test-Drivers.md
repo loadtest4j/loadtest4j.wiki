@@ -1,8 +1,8 @@
 A list of known load test drivers for loadtest4j.
 
-## Known drivers
+## Verified drivers
 
-Drivers that we know about can be found in the [loadtest4j-examples](https://github.com/loadtest4j/loadtest4j-examples) repo.
+Most drivers that we know about can be found in the [loadtest4j-examples](https://github.com/loadtest4j/loadtest4j-examples) repo.
 
 This repo (and its associated CI build):
 
@@ -12,6 +12,6 @@ This repo (and its associated CI build):
 
 ## Other drivers
 
-These drivers are community-supported.
+These drivers are community-supported. We have no automated verifications for them.
 
 * Add your driver here
