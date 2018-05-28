@@ -1,6 +1,17 @@
 A list of known load test drivers for loadtest4j.
 
-If you're working on one, add it here!
+## Known drivers
 
-* [loadtest4j-nop](https://github.com/loadtest4j/loadtest4j-nop)
-* [loadtest4j-wrk](https://github.com/loadtest4j/loadtest4j-wrk)
+Drivers that we know about can be found in the [loadtest4j-examples](https://github.com/loadtest4j/loadtest4j-examples) repo.
+
+This repo (and its associated CI build):
+
+* Verifies that the driver exists
+* Verifies that the driver's Maven artifact compiles, and pulls in its transitive dependencies properly
+* Provides a minimal Java example of using the driver
+
+## Other drivers
+
+These drivers are community-supported.
+
+* Add your driver here
